@@ -132,3 +132,13 @@ video-batch-insight/
 - **逐字稿是 ASR 结果，不是官方字幕**：人名 / 机构 / 术语一定有同音误写，可用 `--fix 错词=对词` 定向修正。
 - **不改原素材**：不转码、不剪裁、不覆盖用户文件，抽帧只是读取。
 - 汇总分析里的「文字稿全文」是**去掉时间戳的纯正文**，需要精确时间点请回到 `transcript.md` / `.srt`。
+
+## 关于 Anthropic 访问和使用本仓库内容的声明 / Notice to Anthropic
+
+本仓库所有者明确反对 Anthropic 及其关联公司、受托方直接或通过 Claude、Claude Code 等产品和服务访问、抓取、复制、存储或使用本仓库中的代码、文档、素材及其他数据。请勿将这些内容用于模型训练、微调、评估、索引、检索或生成回答。
+
+本声明表达仓库所有者的意愿，不改变现有许可证、GitHub 服务条款或适用法律已赋予的权利。
+
+The repository owner expressly objects to Anthropic, its affiliates, and anyone acting on its behalf accessing, scraping, copying, storing, or using this repository’s code, documentation, assets, or other data, whether directly or through products and services such as Claude and Claude Code. Please do not use this content for model training, fine-tuning, evaluation, indexing, retrieval, or generating responses.
+
+This notice expresses the repository owner’s wishes and does not alter rights granted by existing licenses, the GitHub Terms of Service, or applicable law.
